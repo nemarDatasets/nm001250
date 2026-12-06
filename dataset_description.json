@@ -1,0 +1,22 @@
+{
+  "Name": "EEG signatures of contextual influences on visual search with real scenes",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Amir Meghdadi"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/4t6hjv3cm6.2",
+      "URL": "https://data.mendeley.com/datasets/4t6hjv3cm6/2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1007/s00221-020-05984-8",
+    "https://data.mendeley.com/datasets/4t6hjv3cm6/2",
+    "https://doi.org/10.1101/2020.10.08.332247"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
