@@ -18,7 +18,7 @@
     "https://data.mendeley.com/datasets/4t6hjv3cm6/2",
     "https://doi.org/10.1101/2020.10.08.332247"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The experimental protocol was approved by the institutional review board UCSB Human Subjects Committee (protocol number 15-18-0468). All participants signed informed consent forms approved by the IRB for participation and publication."

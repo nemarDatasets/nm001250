@@ -24,7 +24,7 @@ Everything that is not a raw recording is not part of this deposit. See the upst
 
 ## Conversion
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original recordings packaged into BIDS. Sidecar sampling frequency: 512.0 Hz.
 
 ## Licence and ethics status (2026-12-06)
 
