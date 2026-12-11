@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG signatures of contextual influences on visual search with real scenes",
-  "description": "Raw EEG recordings from 13 participants performing a visual search task with real-world scenes, used to study how scene context influences search. Data were recorded with a Biosemi system at 512 Hz and packaged into BIDS from the original Mendeley Data release. The dataset supports analysis of EEG signatures of contextual influences on visual search.",
-  "methods_description": "EEG was recorded with a Biosemi system at 512 Hz during a visual search task (task label exp07) with real scenes. Original BDF recordings were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
+  "description": "Raw EEG recordings from 13 participants performing a visual search task with real-world scenes, designed to examine how scene context influences search. Data were recorded with a Biosemi system at 512 Hz and packaged into BIDS from the original Mendeley Data release, with 13 BDF recordings totaling about 15.3 hours.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 512 Hz during a visual search task (task label exp07). The original BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,14 +23,7 @@
       "term": "contextual influences"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "term": "Biosemi"
     }
   ],
   "related_identifiers": [
@@ -76,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1043c973aca239c0c11dfaffca6603e914188276c585df6981c19186ea5fd117"
+  "source_hash": "756d1fc5e2ae5a3052d27eac18ff923d5ee48f67cff7a12431feb541853b9a3d"
 }
