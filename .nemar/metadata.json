@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG signatures of contextual influences on visual search with real scenes",
-  "description": "Raw EEG recordings from 13 participants performing a visual search task with real-world scenes (task exp07), collected to study how scene context influences search. Data were recorded with a Biosemi system at 512 Hz and total about 15.3 hours. The dataset is a BIDS packaging of a Mendeley Data release, with signal values left unaltered.",
-  "methods_description": "EEG was recorded with a Biosemi system at a 512 Hz sampling rate and stored as BDF files. Files were converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised.",
+  "description": "Raw EEG recordings from 13 participants performing a visual search task with real-world scenes, used to study how scene context influences search. Data were recorded with a Biosemi system at 512 Hz and packaged into BIDS from the original Mendeley Data release. The dataset supports analysis of EEG signatures of contextual influences on visual search.",
+  "methods_description": "EEG was recorded with a Biosemi system at 512 Hz during a visual search task (task label exp07) with real scenes. Original BDF recordings were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,14 @@
       "term": "contextual influences"
     },
     {
-      "term": "attention"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -69,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "df0b6447dd436822da03088805da36f6de01e32537c3244f443d4e72b1f1ca7c"
+  "source_hash": "1043c973aca239c0c11dfaffca6603e914188276c585df6981c19186ea5fd117"
 }
