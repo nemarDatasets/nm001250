@@ -1,3 +1,9 @@
+1.0.2 2026-12-11
+  - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata files in regular Git.
+  - Pin SourceDatasets Version (2).
+  - Add UCSB Human Subjects Committee IRB approval (protocol number 15-18-0468) from doi:10.1007/s00221-020-05984-8.
+  - Remove templated conversion wording from README and CHANGES and bump Version to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +14,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of EEG signatures of contextual influences on visual search with real scenes (DOI 10.17632/4t6hjv3cm6.2): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of EEG signatures of contextual influences on visual search with real scenes (DOI 10.17632/4t6hjv3cm6.2): initial NEMAR BIDS conversion.
