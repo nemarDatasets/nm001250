@@ -1,9 +1,31 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG signatures of contextual influences on visual search with real scenes",
+  "description": "Raw EEG recordings from 13 participants performing a visual search task with real-world scenes (task exp07), collected to study how scene context influences search. Data were recorded with a Biosemi system at 512 Hz and total about 15.3 hours. The dataset is a BIDS packaging of a Mendeley Data release, with signal values left unaltered.",
+  "methods_description": "EEG was recorded with a Biosemi system at a 512 Hz sampling rate and stored as BDF files. Files were converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Amir Meghdadi": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "visual search"
+    },
+    {
+      "term": "real-world scenes"
+    },
+    {
+      "term": "contextual influences"
+    },
+    {
+      "term": "attention"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/4t6hjv3cm6.2",
@@ -31,14 +53,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG signatures of contextual influences on visual search with real scenes",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.93 GB (15 files)"
   ],
@@ -50,24 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted raw EEG dataset of 13 participants performing a visual search task with real scenes, examining how contextual information influences search. Recordings were acquired with a Biosemi system at 512 Hz and total about 15.3 hours. It is a signal-identical BIDS conversion of the original Mendeley Data release.",
-  "methods_description": "EEG was recorded with a Biosemi system at 512 Hz and stored as BDF files. The conversion to BIDS left the signals unmodified; only header date, patient and recording fields were anonymised.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "visual search"
-    },
-    {
-      "term": "real-world scenes"
-    },
-    {
-      "term": "contextual influences"
-    },
-    {
-      "term": "attention"
-    }
-  ],
-  "source_hash": "6131373c9e43b7c07720310e97fc36681f52b0802df066935068c11bd6705178"
+  "source_hash": "df0b6447dd436822da03088805da36f6de01e32537c3244f443d4e72b1f1ca7c"
 }
